@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Daily Explainer Bot</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0a0f1f;
+      --surface: #131c36;
+      --text: #f5f7ff;
+      --muted: #9aa8c7;
+      --accent: #4f8cff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      padding: 40px 24px;
+      line-height: 1.68;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid rgba(255,255,255,.1);
+      border-radius: 20px;
+      padding: 40px;
+    }
+    h1 { margin: 0 0 8px; font-size: 28px; }
+    h2 { margin: 28px 0 8px; font-size: 18px; color: var(--text); }
+    p, li { color: var(--muted); }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .meta { font-size: 14px; color: var(--muted); margin-bottom: 24px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy</h1>
+    <p class="meta">Daily Explainer Bot &middot; Last updated: December 25, 2026</p>
+
+    <h2>1. Purpose</h2>
+    <p>
+      Daily Explainer Bot is a private, single-user desktop utility created to automate uploading
+      educational explainer videos and thumbnails to the owner's own YouTube channel via the
+      YouTube Data API v3. It is not offered as a public service.
+    </p>
+
+    <h2>2. Data Accessed</h2>
+    <ul>
+      <li><code>https://www.googleapis.com/auth/youtube.upload</code> — used strictly to upload videos and thumbnails selected by the owner.</li>
+      <li><code>https://www.googleapis.com/auth/youtube.readonly</code> — used strictly to verify the connected YouTube channel name and ID after sign-in.</li>
+    </ul>
+
+    <h2>3. Data Storage &amp; Sharing</h2>
+    <p>
+      OAuth access and refresh tokens are stored exclusively on the owner's local computer.
+      Daily Explainer Bot does not operate an external backend server, does not collect analytics,
+      and does not sell, rent, transfer, or share Google user data with any third party.
+    </p>
+
+    <h2>4. Revoking Access &amp; Deletion</h2>
+    <p>
+      You can revoke access at any time via
+      <a href="https://myaccount.google.com/permissions">Google Account Permissions</a>
+      and delete the local token file from the owner's machine.
+    </p>
+
+    <h2>5. Contact</h2>
+    <p>
+      For questions about this tool or privacy policy, reach out via GitHub at
+      <a href="https://github.com/bhoot45">https://github.com/bhoot45</a>.
+    </p>
+
+    <p style="margin-top:28px;"><a href="./">&larr; Back to Home</a></p>
+  </main>
+</body>
+</html>
